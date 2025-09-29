@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0d1117;
+    color: #e6edf3;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    background-color: #161b22;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    margin-top: 0;
+}
+
+.date-selector {
+    margin-top: 10px;
+}
+
+.date-selector label {
+    margin-right: 10px;
+}
+
+#date-input {
+    padding: 5px;
+    border: none;
+    border-radius: 4px;
+    background-color: #21262d;
+    color: #e6edf3;
+}
+
+#get-apod {
+    padding: 5px 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: #238636;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#get-apod:hover {
+    background-color: #2ea043;
+}
+
+#apod-container {
+    max-width: 800px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #161b22;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#apod-title {
+    text-align: center;
+    color: #58a6ff;
+}
+
+#apod-media {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#apod-media img,
+#apod-media iframe {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+#apod-description {
+    line-height: 1.6;
+    text-align: justify;
+}

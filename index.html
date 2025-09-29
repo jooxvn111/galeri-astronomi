@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Astronomi NASA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Galeri Astronomi NASA</h1>
+        <div class="date-selector">
+            <label for="date-input">Pilih Tanggal:</label>
+            <input type="date" id="date-input">
+            <button id="get-apod">Lihat Gambar</button>
+        </div>
+    </header>
+
+    <main id="apod-container">
+        <h2 id="apod-title"></h2>
+        <p id="apod-date"></p>
+        <div id="apod-media"></div>
+        <p id="apod-description"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
